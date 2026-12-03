@@ -28,7 +28,7 @@ o+`        `-` ``..-:yooos-..----------..`
            `d.                     .d`
 */
 
-//------------ OPTIONS TO GO FAST ------------//
+// #region --------- Options to Go Fast ----------
 
 //#define GOTTA_GO_FAST_BUT_ZLEVELS_TOO_SLOW 1  // Only include the tiny map Devtest, no other zlevels. Boots way faster
 
@@ -93,46 +93,45 @@ o+`        `-` ``..-:yooos-..----------..`
 // This is expensive. don't turn it on on the server unless you want things to be bad and slow
 //#define DELETE_QUEUE_DEBUG
 
-// Update queue debug toggle
-// Probably don't turn it on on a real server but also I have no idea what an update queue is vOv
+/// Probably don't turn it on on a real server but also I have no idea what an update queue is vOv.
 //#define UPDATE_QUEUE_DEBUG
 
-// Image deletion debug
-// DO NOT ENABLE THIS ON THE SERVER FOR FUCKS SAKE
+/// DO NOT ENABLE THIS ON THE SERVER FOR FUCKS SAKE.
 //#define IMAGE_DEL_DEBUG
 
-// Machine processing debug
-// Apparently not that hefty but still
+/// Apparently not that hefty but still.
 //#define MACHINE_PROCESSING_DEBUG
 
-// Queue worker statistics
-// Probably hefty
+/// Probably hefty.
 //#define QUEUE_STAT_DEBUG
 
-// Enable local authentication using a dummy version of the goonhub authentication process
+/// Enable local authentication using a dummy version of the goonhub authentication process.
 //#define TEST_AUTH
 
-//Don't automatically grant admin to all localhost connections
+/// Don't automatically grant admin to all localhost connections.
 //#define DONT_ADMIN_MEE
 
-// Makes the code crash / log when an abstract type is instantiated.
-// see _stadlib/_types.dm for details
+/// Makes the code crash when an abstract type is instantiated. See _std/types.dm:32 for details.
 // #define ABSTRACT_VIOLATION_CRASH
+/// Makes the code log a warning when an abstract type is instantiated. See _std/types.dm:37 for details.
 // #define ABSTRACT_VIOLATION_WARN
 
-// Makes the delete queue go through every single datum in the game when a hard del happens
-// It gets reported to the debug log. This process takes about 4 minutes per hard deletion
-// (during that time the server will be frozen).
+/// Makes the delete queue go through every datum in the game when a hard del happens - reported to the debug log. This takes about 4 minutes per hard deletion (during that time the server will be frozen).
 // #define LOG_HARD_DELETE_REFERENCES
+/// Same as Log hard delete references, electric boogaloo.
 // #define LOG_HARD_DELETE_REFERENCES_2_ELECTRIC_BOOGALOO
 
-// Toggle this to turn .dispose() into qdel( ). Useful for trying to find lingering references locally.
+/// Toggle this to turn .dispose() into qdel(). Useful for trying to find lingering references locally.
 //#define DISPOSE_IS_QDEL
 
-// Toggle this to enable perspective wall icons in .dmm-compatible map editors. By default, icons in the editor will be flat.
+/// Toggle this to enable perspective wall icons in .dmm-compatible map editors. By default, icons in the editor will be flat.
 //#define USE_PERSPECTIVE_EDITOR_WALLS
 
-//------------- MAP OVERRIDES -------------//
+/// Enable additional world.log logging.
+//#define Z_LOG_ENABLE
+
+// #endregion
+// #region --------- Map Overrides ---------------
 
 //#define MAP_OVERRIDE_DEVTEST      // Developer Testing map, by cringe
 
@@ -145,13 +144,13 @@ o+`        `-` ``..-:yooos-..----------..`
 //-------Rotation maps:
 //#define MAP_OVERRIDE_COGMAP       // Cogmap1, by Dr. Cogwerks
 //#define MAP_OVERRIDE_COGMAP2      // Cogmap2, by Dr. Cogwerks
-//#define MAP_OVERRIDE_DONUT2       // Updated Donut Station 2, by committee.
 //#define MAP_OVERRIDE_DONUT3       // Donut Station 3, by Ryumi
 //#define MAP_OVERRIDE_KONDARU      // Kondaru Station, by Kubius
 //#define MAP_OVERRIDE_CLARION      // NSS Clarion (Used to be Destiny's Alt), by Dionsu and a69andahalf.
 //#define MAP_OVERRIDE_OSHAN        // Oshan Laboratory, Abzu, by committee
 //#define MAP_OVERRIDE_NADIR        // Nadir Extraction Site by Kubius
 //#define MAP_OVERRIDE_NEON					// Neon by Sord
+//#define MAP_OVERRIDE_MENHIR       // The one with the big artifact in it
 
 //-------Discontinued or gimmick maps:
 //#define MAP_OVERRIDE_ATLAS        // NCS Atlas, by Gannets (and Kubius)
@@ -160,32 +159,49 @@ o+`        `-` ``..-:yooos-..----------..`
 //#define MAP_OVERRIDE_DENSITY2     // Density2 (second smallest map), by Emily
 //#define MAP_OVERRIDE_PROBSTATION  // Randomly generated map
 
-//#define GENERATE_GOONHUB_MAP // Generate map screenshots for goonhub map viewer (NOT USED NORMALLY). Use with a map override.
+/// Generate map screenshots for goonhub map viewer (NOT USED NORMALLY). Use together with a map override above.
+//#define GENERATE_GOONHUB_MAP
 
-//------------ Unit Test Framework ------------//
+// #endregion
+// #region --------- Unit Test Framework ---------
 
+/// Enable the unit test framework.
 //#define UNIT_TESTS
-//#define UNIT_TESTS_RUN_TILL_COMPLETION // Bypass 10 Second Limit
-//#define UNIT_TESTS_REGRESSION_ONLY // Only run /datum/unit_test/regression subtypes
-//#define UNIT_TEST_TYPES /datum/unit_test/explosion_test, /datum/unit_test/deletion_regressions // Only run tests of these types - comma separated list of types
+/// Bypass 10 Second Limit.
+//#define UNIT_TESTS_RUN_TILL_COMPLETION
+/// Only run /datum/unit_test/regression subtypes.
+//#define UNIT_TESTS_REGRESSION_ONLY
+/// Only run tests of these types - comma separated list of types
+//#define UNIT_TEST_TYPES /datum/unit_test/explosion_test, /datum/unit_test/deletion_regressions
 
-#ifdef CI_RUNTIME_CHECKING
-#define CHECK_MORE_RUNTIMES 1
-#endif
+// #endregion
+// #region --------- Holidays and Such -----------
 
-//------ HOLIDAYS AND OTHER SUCH TOGGLES ------//
+/// Roleplay mode toggle.
+//#define RP_MODE
 
-//#define RP_MODE 1
-//#define HALLOWEEN 1
-//#define SEASON_WINTER 1
-//#define SEASON_SPRING 1
-//#define SEASON_SUMMER 1
-//#define SEASON_AUTUMN 1
-//#define XMAS 1
-//#define CANADADAY 1
-//#define FOOTBALL_MODE 1
-//#define ENABLE_ARTEMIS // Enables artemis for development
-//#define MIDSUMMER 1
+/// Disable automatic season based on server build time
+//#define SEASON_MANUAL_ONLY
+
+//#define SEASON_WINTER
+//#define SEASON_SPRING
+//#define SEASON_SUMMER
+//#define SEASON_AUTUMN
+
+/// Halloween event toggle.
+//#define HALLOWEEN
+/// Christmas event toggle.
+//#define XMAS
+/// Canada Day event toggle.
+//#define CANADADAY
+/// Football mode toggle.
+//#define FOOTBALL_MODE
+/// Enables artemis for development.
+//#define ENABLE_ARTEMIS
+/// Midsummer event toggle.
+//#define MIDSUMMER
+
+// #endregion
 
 //----- Testmerge & Revision Information -----//
 
@@ -216,6 +232,10 @@ o+`        `-` ``..-:yooos-..----------..`
 //#define PRELOAD_RSC_URL ""
 
 // -- Internal __build.dm stuff --
+#ifdef CI_RUNTIME_CHECKING
+#define CHECK_MORE_RUNTIMES
+#endif
+
 #ifdef GENERATE_GOONHUB_MAP
 #define GOTTA_GO_FAST_BUT_ZLEVELS_TOO_SLOW
 #define IM_REALLY_IN_A_FUCKING_HURRY_HERE

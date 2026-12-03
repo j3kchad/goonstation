@@ -31,16 +31,16 @@ TYPEINFO(/mob/living/critter/robotic/bot)
 
 	New()
 		. = ..()
-		remove_lifeprocess(/datum/lifeprocess/blindness)
-		remove_lifeprocess(/datum/lifeprocess/blood)
-		remove_lifeprocess(/datum/lifeprocess/radiation)
+		src.RemoveElement(/datum/element/lifeprocess/blindness)
+		src.RemoveElement(/datum/element/lifeprocess/blood)
+		src.RemoveElement(/datum/element/lifeprocess/radiation)
 		new /obj/item/implant/access/infinite/assistant(src)
 
 	setup_hands()
 		..()
 		var/datum/handHolder/HH = hands[1]
 		HH.limb = new /datum/limb/small_critter
-		HH.icon = 'icons/mob/critter_ui.dmi'
+		HH.icon = 'icons/mob/critter_hands.dmi'
 		HH.icon_state = "handn"
 		HH.name = "grabber"
 		HH.limb_name = "grabber"

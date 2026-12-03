@@ -38,6 +38,8 @@
 
 	var/wool_grown = 0
 
+	var/wool_counter = 0
+
 	var/wool_type = /obj/item/material_piece/cloth/wool/white
 
 	var/custom_icon = FALSE
@@ -69,7 +71,7 @@
 
 	restore_life_processes()
 		. = ..()
-		add_lifeprocess(/datum/lifeprocess/ranch/sheep/grow_wool)
+		src.AddElement(/datum/element/lifeprocess/ranch/sheep/grow_wool)
 
 	death(var/gibbed, var/do_drop_equipment = 1)
 		. = ..()
@@ -83,7 +85,7 @@
 
 	reduce_lifeprocess_on_death()
 		. = ..()
-		remove_lifeprocess(/datum/lifeprocess/ranch/sheep/grow_wool)
+		src.RemoveElement(/datum/element/lifeprocess/ranch/sheep/grow_wool)
 
 	update_icon()
 
@@ -115,7 +117,7 @@
 		..()
 		var/datum/handHolder/HH = hands[1]
 		HH.limb = new /datum/limb/small_critter
-		HH.icon = 'icons/mob/critter_ui.dmi'
+		HH.icon = 'icons/mob/critter_hands.dmi'
 		var/datum/limb/small_critter/LSC = HH.limb
 		LSC.actions = list("hoofs", "kicks", "bashes", "stomps on")
 		HH.icon_state = "handn"
@@ -125,7 +127,7 @@
 
 		HH = hands[2]
 		HH.limb = new /datum/limb/mouth/small	// if not null, the special limb to use when attack_handing
-		HH.icon = 'icons/mob/critter_ui.dmi'	// the icon of the hand UI background
+		HH.icon = 'icons/mob/critter_hands.dmi'	// the icon of the hand UI background
 		HH.icon_state = "mouth"					// the icon state of the hand UI background
 		HH.name = "mouth"						// designation of the hand - purely for show
 		HH.limb_name = "mouth"					// name for the dummy holder
@@ -227,7 +229,7 @@
 			. = ..()
 
 	gossip(var/mob/M)
-		if(src == M)
+		if(!M || src == M)
 			return
 		if(src.mate && src.mate == M)
 			return
@@ -238,19 +240,19 @@
 			return
 		src.update_friendlist(M,remove = 1)
 		src.update_shitlist(M)
-		src.ai.interrupt()
+		src.ai?.interrupt()
 		if(src.mate)
 			src.mate.update_friendlist(M,remove = 1)
 			src.mate.update_shitlist(M)
-			src.mate.ai.interrupt()
+			src.mate.ai?.interrupt()
 		if(P)
 			P.update_friendlist(M,remove = 1)
 			P.update_shitlist(M)
-			P.ai.interrupt()
+			P.ai?.interrupt()
 			if(P.mate)
 				P.mate.update_friendlist(M,remove = 1)
 				P.mate.update_shitlist(M)
-				P.mate.ai.interrupt()
+				P.mate.ai?.interrupt()
 
 	create_child(var/mob/M)
 		var/mob/living/critter/small_animal/ranch_base/sheep/S = M
@@ -297,26 +299,6 @@
 				S.baby = child
 
 				child.visible_message(SPAN_NOTICE("Hey! Where did that [child] come from?"))
-
-/datum/lifeprocess/ranch/sheep/grow_wool
-	var/wool_counter = 0
-	process()
-		var/mob/living/critter/small_animal/ranch_base/sheep/S = critter_owner
-		if(istype(S))
-			if(S.stage == RANCH_STAGE_CHILD)
-				return
-			if(S.wool_grown)
-				wool_counter = 0
-				return
-			else
-				wool_counter += get_multiplier()
-				var/chance = max(clamp(S.happiness,0,100) - clamp(((S.hunger-25)*2) + wool_counter,0,100),20)
-				if(wool_counter >= 100)
-					S.grow_wool()
-				else if (wool_counter >= 30 && prob(chance))
-					S.grow_wool()
-				else
-					return
 
 /mob/living/critter/small_animal/ranch_base/sheep/white
 	name = "lamb"

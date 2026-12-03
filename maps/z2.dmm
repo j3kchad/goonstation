@@ -14592,6 +14592,9 @@
 /area/owlery/owleryhall)
 "bjb" = (
 /obj/storage/closet/syndicate,
+/obj/decal/poster/flag/syndicate{
+	pixel_y = 32
+	},
 /turf/unsimulated/floor/carpet/grime,
 /area/drone/crew_quarters)
 "bjc" = (
@@ -18091,8 +18094,7 @@
 	desc = "A very broken microwave, containing a very exploded casserole.";
 	icon = 'icons/misc/hstation.dmi';
 	icon_state = "hmicro";
-	name = "broken microwave oven";
-	pixel_y = 10
+	name = "broken microwave oven"
 	},
 /turf/unsimulated/floor/specialroom/cafeteria,
 /area/iomoon/base)
@@ -22082,6 +22084,9 @@
 /obj/item/paper_bin,
 /obj/item/pen/sleepypen,
 /obj/item/stamp/syndicate,
+/obj/decal/poster/flag/syndicate{
+	pixel_y = 32
+	},
 /turf/unsimulated/floor/carpet/red/fancy/edge/nw,
 /area/syndicate_station/battlecruiser)
 "bLd" = (
@@ -26617,6 +26622,8 @@
 /obj/machinery/door/airlock/pyro/command/syndicate{
 	dir = 4
 	},
+/obj/mapping_helper/airlock/hardener,
+/obj/mapping_helper/airlock/aiDisabler,
 /turf/unsimulated/floor/black,
 /area/syndicate_station/battlecruiser)
 "cbs" = (
@@ -28419,9 +28426,7 @@
 /turf/unsimulated/floor,
 /area/crunch)
 "ciY" = (
-/obj/critter/domestic_bee/bubs{
-	desc = "A greater domestic space-bee that happens to be <s>particularly pudgy and obstinate</s> KIDNAPPED!!!"
-	},
+/obj/fakeobject/bubs_standee,
 /turf/unsimulated/floor/wood/two,
 /area/centcom/offices/bubs)
 "cja" = (
@@ -28655,19 +28660,6 @@
 	icon_state = "track_1"
 	},
 /area/sim/racing_track)
-"cjH" = (
-/obj/machinery/computer/secure_data/detective_computer{
-	authenticated = "VR Office";
-	desc = "The VR representation of a security software package.";
-	require_login = 0;
-	screen = 1
-	},
-/turf/unsimulated/floor{
-	icon = 'icons/misc/beach.dmi';
-	icon_state = "sand";
-	name = "sand"
-	},
-/area/sim/area2)
 "cjI" = (
 /obj/machinery/computer/arcade{
 	desc = "The VR representation of a popular computer game."
@@ -31973,6 +31965,8 @@
 	dir = 4;
 	name = "Syndicate Pirate Radio"
 	},
+/obj/mapping_helper/airlock/hardener,
+/obj/mapping_helper/airlock/aiDisabler,
 /turf/unsimulated/floor/black/grime,
 /area/syndicate_station/battlecruiser)
 "cvQ" = (
@@ -44637,6 +44631,9 @@
 	icon_state = "bedsheet-red";
 	name = "syndicate bedsheet"
 	},
+/obj/decal/poster/flag/syndicate{
+	pixel_y = 32
+	},
 /turf/unsimulated/floor/redblack{
 	dir = 1
 	},
@@ -47039,8 +47036,7 @@
 "dwj" = (
 /obj/table/wood/auto/desk,
 /obj/item/stamp{
-	assignment = "Chief Chimp";
-	is_reassignable = 0
+	name = "chief chimp's rubber stamp"
 	},
 /turf/unsimulated/floor/engine/caution/south,
 /area/centcom/offices/mordent)
@@ -47670,32 +47666,6 @@
 	pixel_y = 10
 	},
 /obj/item/dice/d100/satan,
-/turf/unsimulated/floor/carpet/office,
-/area/centcom/offices/gerhazo)
-"dyf" = (
-/obj/item/clothing/suit/cardboard_box{
-	icon_state = "c_box-HS";
-	name = "cardboard box - 'S.P.A.R.K.'";
-	pixel_x = 10;
-	pixel_y = 18
-	},
-/obj/machinery/computer/secure_data/detective_computer,
-/obj/item/paper{
-	icon_state = "paper_stamped";
-	info = "<br><span style='font-family: Georgia; font-style: normal; font-weight: normal; font-size: 16px; color: red;'><b>\[</b>REJECTED<b>]</b></span><br>";
-	layer = 2;
-	name = "holiday request";
-	pixel_x = 7;
-	pixel_y = -6
-	},
-/obj/item/clothing/suit/cardboard_box{
-	name = "cardboard box - 'S.P.A.R.K.'";
-	pixel_x = 16;
-	pixel_y = -3
-	},
-/obj/machinery/light{
-	dir = 1
-	},
 /turf/unsimulated/floor/carpet/office,
 /area/centcom/offices/gerhazo)
 "dyg" = (
@@ -50439,7 +50409,7 @@
 "dIY" = (
 /turf/unsimulated/floor{
 	dir = 1;
-	icon = 'icons/obj/stationobjs.dmi';
+	icon = 'icons/obj/poolballpit.dmi';
 	icon_state = "ballpitfloor";
 	name = "ball pit"
 	},
@@ -50541,7 +50511,7 @@
 /area/centcom/lounge)
 "dJn" = (
 /turf/unsimulated/floor{
-	icon = 'icons/obj/stationobjs.dmi';
+	icon = 'icons/obj/poolballpit.dmi';
 	icon_state = "ballpitfloor";
 	name = "ball pit"
 	},
@@ -50551,7 +50521,7 @@
 	dir = 4
 	},
 /turf/unsimulated/floor{
-	icon = 'icons/obj/stationobjs.dmi';
+	icon = 'icons/obj/poolballpit.dmi';
 	icon_state = "ballpitfloor";
 	name = "ball pit"
 	},
@@ -53934,6 +53904,9 @@
 /obj/decal/stripe_caution,
 /turf/unsimulated/floor/plating,
 /area/crater/biodome/research)
+"dXs" = (
+/turf/unsimulated/wall/auto/adventure/icemoon,
+/area/precursor/menhir)
 "dXD" = (
 /obj/cable{
 	icon_state = "4-8"
@@ -54146,20 +54119,6 @@
 	dir = 4
 	},
 /area/owlery/Owlopen)
-"edr" = (
-/obj/machinery/door/unpowered/wood{
-	dir = 8;
-	icon = 'icons/obj/doors/door_office.dmi';
-	lock_dir = 4
-	},
-/turf/unsimulated/floor/wood/two{
-	desc = " It is made of wood.";
-	explosion_protection = 1;
-	explosion_resistance = 1;
-	name = "wood floor";
-	opaque_atom_count = 1
-	},
-/area/centcom/offices/sord)
 "edL" = (
 /turf/unsimulated/floor/dream/beach{
 	icon_state = "shore-44"
@@ -54377,6 +54336,11 @@
 /obj/item/currency/buttcoin,
 /turf/unsimulated/floor/plating,
 /area/afterlife/bar)
+"eli" = (
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "elx" = (
 /turf/unsimulated/floor/grey/corner,
 /area/centcom/offices{
@@ -54974,6 +54938,14 @@
 	dir = 9
 	},
 /area/iomoon/base)
+"eMP" = (
+/turf/unsimulated/floor/setpieces/bluefloor{
+	icon_state = "black";
+	density = 1;
+	desc = "The silence is deafening.";
+	name = "nothing"
+	},
+/area/precursor/menhir)
 "eNc" = (
 /obj/creepy_sound_trigger,
 /turf/unsimulated/floor/setpieces{
@@ -55336,6 +55308,12 @@
 /obj/decal/cleanable/oil,
 /turf/space,
 /area/watchful_eye_sensor)
+"eYt" = (
+/obj/map/light/cyan{
+	brightness = 7
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "eYK" = (
 /obj/decal/poster/wallsign/fire,
 /turf/unsimulated/wall/auto/lead/gray,
@@ -55412,6 +55390,12 @@
 /obj/machinery/light/incandescent/broken,
 /turf/unsimulated/floor/blackwhite/whitegrime,
 /area/observatory)
+"fdz" = (
+/obj/machinery/door/unpowered/blue{
+	dir = 4
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "fdC" = (
 /turf/unsimulated/floor/caution/west,
 /area/observatory)
@@ -55428,6 +55412,16 @@
 /obj/structure/woodwall,
 /turf/unsimulated/floor/plating,
 /area/retentioncenter)
+"fep" = (
+/obj/item/chilly_orb{
+	id = "DECEIT";
+	color = "#f7e0e0";
+	desc = "Your eyes can't quite seem to focus on it. Something is wrong here."
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "feE" = (
 /obj/machinery/door/airlock/pyro/command{
 	name = "Research Director's Office"
@@ -55475,6 +55469,14 @@
 	dir = 4
 	},
 /area/owlery/office)
+"fge" = (
+/obj/precursor_puzzle/innervator{
+	vision_description = "Again and again, light passes over a sundial. Once and once, light passes over an orb. The orb is remembered. The door is remembered."
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "fgg" = (
 /obj/indestructible/shuttle_corner{
 	dir = 4;
@@ -55621,6 +55623,12 @@
 /obj/item/bananapeel,
 /turf/unsimulated/floor/black/side,
 /area/iomoon/base)
+"fkk" = (
+/obj/random_item_spawner/menhir/a_bunch,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "fks" = (
 /obj/table/auto,
 /obj/item/paper/image/businesscard/mabinogi,
@@ -55728,6 +55736,15 @@
 	},
 /turf/unsimulated/floor/wood/two,
 /area/centcom/offices/mrfishstick)
+"foy" = (
+/obj/precursor_puzzle/sphere,
+/obj/map/light/cyan{
+	brightness = 8
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "foM" = (
 /obj/mesh/catwalk{
 	dir = 4
@@ -56074,6 +56091,19 @@
 	},
 /turf/unsimulated/wall/auto/adventure/icemooninterior,
 /area/precursor)
+"fEd" = (
+/obj/machinery/door/unpowered/blue{
+	friendly_object = /obj/item/raw_material/cobryl;
+	color = "#f79090";
+	name = "thrumming edifice";
+	desc = "The fissures and seams run red. That can't be good.";
+	tag = "vestibule_of_grief";
+	locks_on_open = 1
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "fEh" = (
 /obj/decal/poster/wallsign/framed_award/mdlicense{
 	desc = "This is Sirka Greenest's Head Surgeon medical licence. Worth nothing these days.";
@@ -56330,6 +56360,10 @@
 "fQk" = (
 /turf/unsimulated/floor/black/corner,
 /area/iomoon/base)
+"fQM" = (
+/obj/precursor_puzzle/innervator/red_east,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "fRh" = (
 /obj/map/light/graveyard,
 /obj/tree{
@@ -56666,6 +56700,14 @@
 	dir = 6
 	},
 /area/crypt/graveyard)
+"gci" = (
+/obj/machinery/door/unpowered/blue{
+	dir = 4
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "gcn" = (
 /turf/unsimulated/wall/auto/lead/blue,
 /area/centcom)
@@ -57096,6 +57138,12 @@
 /obj/decal/cleanable/dirt/dirt5,
 /turf/unsimulated/floor/plating,
 /area/sim/gunsim/lobby)
+"gtp" = (
+/obj/map/light/cyan{
+	brightness = 7
+	},
+/turf/unsimulated/wall/auto/adventure/icemooninterior,
+/area/precursor/menhir)
 "gtA" = (
 /obj/fakeobject/pipe{
 	color = "b4b4b4";
@@ -57149,6 +57197,12 @@
 /obj/machinery/navbeacon/lunar/tour6,
 /turf/unsimulated/floor/plating,
 /area/moon/museum)
+"guK" = (
+/obj/precursor_puzzle/innervator{
+	vision_description = "éd, èd, lú-kúr-ra..."
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "guT" = (
 /obj/mapping_helper/wingrille_spawn/auto,
 /turf/unsimulated/floor/plating,
@@ -57306,6 +57360,18 @@
 	},
 /turf/simulated/floor/white/grime,
 /area/observatory)
+"gzG" = (
+/obj/precursor_puzzle/orb_stand{
+	id = "LAMENT";
+	target_id = "KINSHIP";
+	safeish = 1;
+	assembled = 1;
+	ready = 1;
+	invisibility = 101;
+	density = 0
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor)
 "gzH" = (
 /obj/machinery/computer/camera_viewer{
 	dir = 8
@@ -57554,6 +57620,12 @@
 "gGM" = (
 /turf/unsimulated/floor/void/channel,
 /area/adventure/channel/teleport)
+"gHj" = (
+/obj/map/light/dimred,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "gHt" = (
 /obj/mesh/grille/steel,
 /turf/unsimulated/floor/plating,
@@ -57726,6 +57798,8 @@
 	name = "barracks"
 	},
 /obj/mapping_helper/airlock/bolter,
+/obj/mapping_helper/airlock/hardener,
+/obj/mapping_helper/airlock/aiDisabler,
 /turf/unsimulated/floor/red,
 /area/syndicate_station/battlecruiser)
 "gNx" = (
@@ -57995,6 +58069,32 @@
 	opacity = 0
 	},
 /area/centcom/lounge)
+"gZl" = (
+/obj/item/clothing/suit/cardboard_box{
+	icon_state = "c_box-HS";
+	name = "cardboard box - 'S.P.A.R.K.'";
+	pixel_x = 10;
+	pixel_y = 18
+	},
+/obj/filing_cabinet,
+/obj/item/paper{
+	icon_state = "paper_stamped";
+	info = "<br><span style='font-family: Georgia; font-style: normal; font-weight: normal; font-size: 16px; color: red;'><b>\[</b>REJECTED<b>]</b></span><br>";
+	layer = 2;
+	name = "holiday request";
+	pixel_x = 7;
+	pixel_y = -6
+	},
+/obj/item/clothing/suit/cardboard_box{
+	name = "cardboard box - 'S.P.A.R.K.'";
+	pixel_x = 16;
+	pixel_y = -3
+	},
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/unsimulated/floor/carpet/office,
+/area/centcom/offices/gerhazo)
 "gZQ" = (
 /turf/unsimulated/wall/generic{
 	icon = 'icons/misc/worlds.dmi';
@@ -58149,6 +58249,12 @@
 	},
 /turf/unsimulated/wall/auto/adventure/iomoon/interior,
 /area/iomoon/robot_ruins)
+"hik" = (
+/obj/map/light/dimred,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "hir" = (
 /obj/lattice{
 	dir = 1;
@@ -58345,6 +58451,12 @@
 /obj/item/extinguisher,
 /turf/unsimulated/floor/damaged1,
 /area/watchful_eye_sensor)
+"hpW" = (
+/mob/living/critter/shade/lordly,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "hqg" = (
 /obj/fakeobject/dreambeach/mercury,
 /turf/unsimulated/floor/dream/beach,
@@ -58613,6 +58725,11 @@
 	dir = 5
 	},
 /area/centcom/offices/aloe)
+"hyO" = (
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "hzi" = (
 /obj/decal/poster/wallsign/stencil/left/six,
 /turf/unsimulated/floor/setpieces/gauntlet,
@@ -59428,6 +59545,9 @@
 /obj/mapping_helper/access/owlmaint,
 /turf/unsimulated/floor/plating,
 /area/owlery/staffhall)
+"ikq" = (
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "iku" = (
 /obj/stool/chair/office/blue{
 	dir = 4;
@@ -59947,6 +60067,12 @@
 "iDk" = (
 /turf/unsimulated/floor/grime,
 /area/sim/gunsim/lobby)
+"iDu" = (
+/obj/precursor_puzzle/innervator{
+	vision_description = "e-zé ina gú-ri-ta..."
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "iDD" = (
 /obj/landmark/lrt/io,
 /turf/unsimulated/iomoon/plating,
@@ -60982,6 +61108,14 @@
 /obj/machinery/door/window/westright,
 /turf/unsimulated/floor,
 /area/centcom/lounge)
+"jkW" = (
+/obj/precursor_puzzle/orb_stand{
+	id = "FORGOTTEN";
+	target_id = "FORLORN";
+	safeish = 1
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "jla" = (
 /obj/fakeobject{
 	anchored = 1;
@@ -61042,6 +61176,13 @@
 /obj/decal/cleanable/blood/tracks,
 /turf/unsimulated/floor/plating,
 /area/hospital/underground)
+"jmd" = (
+/obj/decoration/decorativeplant/plant7{
+	pixel_x = -5;
+	pixel_y = 1
+	},
+/turf/unsimulated/floor/wood/seven,
+/area/sim/gunsim/lobby)
 "jmi" = (
 /obj/mapping_helper/wingrille_spawn/auto,
 /turf/unsimulated/floor/plating,
@@ -61803,6 +61944,9 @@
 /obj/machinery/light/runway_light/delay2,
 /turf/space,
 /area/syndicate_station_space)
+"jQt" = (
+/turf/unsimulated/wall/auto/adventure/icemooninterior,
+/area/precursor/menhir)
 "jQN" = (
 /obj/mesh/catwalk,
 /obj/cable{
@@ -62778,6 +62922,10 @@
 /obj/lattice,
 /turf/space,
 /area/watchful_eye_sensor)
+"kzZ" = (
+/obj/map/light/cyan,
+/turf/unsimulated/wall/auto/adventure/icemoon,
+/area/precursor/menhir)
 "kAr" = (
 /turf/unsimulated/floor/grey/side{
 	dir = 4
@@ -62908,6 +63056,12 @@
 	icon_state = "shore-22"
 	},
 /area/titlescreen)
+"kDb" = (
+/obj/random_item_spawner/menhir/one,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "kDP" = (
 /obj/disposalpipe/segment{
 	dir = 4
@@ -63707,6 +63861,11 @@
 	},
 /turf/unsimulated/floor/wood/two,
 /area/centcom/offices/moriarty)
+"lkr" = (
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "lkO" = (
 /obj/machinery/door/airlock/pyro/maintenance,
 /turf/unsimulated/floor/plating,
@@ -63758,6 +63917,10 @@
 	dir = 1
 	},
 /area/meat_derelict/entry)
+"lmA" = (
+/obj/map/light/dimred,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "lmT" = (
 /obj/mapping_helper/wingrille_spawn/auto/tuff,
 /turf/unsimulated/floor/wood/three,
@@ -64292,6 +64455,11 @@
 "lGN" = (
 /turf/unsimulated/floor/void/channel,
 /area/adventure/channel)
+"lGO" = (
+/obj/rack/precursor,
+/obj/item/raw_material/cobryl,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "lGP" = (
 /turf/unsimulated/floor/logo_xg{
 	icon_state = "logo_xg14"
@@ -65227,6 +65395,16 @@
 	},
 /turf/unsimulated/floor,
 /area/iomoon/base)
+"mwT" = (
+/obj/map/light/dimred,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
+"mwW" = (
+/obj/rack/precursor,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "mxo" = (
 /obj/admin_plaque{
 	name = "Azrun's Office";
@@ -65619,6 +65797,19 @@
 	icon_state = "ancient-12"
 	},
 /area/crater/cave)
+"mNY" = (
+/obj/machinery/door/unpowered/wood{
+	dir = 8;
+	icon = 'icons/obj/doors/door_office.dmi';
+	lock_dir = 4
+	},
+/turf/unsimulated/floor/wood/two{
+	desc = " It is made of wood.";
+	explosion_protection = 1;
+	explosion_resistance = 1;
+	name = "wood floor"
+	},
+/area/centcom/offices/sord)
 "mOs" = (
 /obj/machinery/door/poddoor/blast/pyro/podbay_autoclose/syndicate_horizontal,
 /turf/unsimulated/floor/shuttlebay,
@@ -65958,6 +66149,9 @@
 	},
 /turf/space,
 /area/syndicate_station_space)
+"ncb" = (
+/turf/unsimulated/floor/arctic/snow/ice,
+/area/precursor/menhir)
 "ndE" = (
 /obj/lattice{
 	dir = 6;
@@ -66130,6 +66324,15 @@
 	name = "strange surface"
 	},
 /area/crater/cave/lower)
+"nkT" = (
+/obj/transposition_trigger{
+	go_to = "a_crown_of_silver";
+	tag = "a_quiet_repose"
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "nlC" = (
 /turf/unsimulated/floor/black/corner{
 	dir = 1
@@ -66305,6 +66508,20 @@
 	},
 /turf/unsimulated/floor/plating,
 /area/moon/museum)
+"nuu" = (
+/obj/rack/precursor/pressure/ringstand{
+	tag = "menhir_plinth"
+	},
+/obj/item/clothing/gloves/ring/ominous{
+	pixel_y = 11;
+	rand_pos = 0
+	},
+/obj/precursor_puzzle/innervator{
+	vision_description = "A vast eye of shining silver fixes its gaze, incandescent as the noon sun, on the pedestal before you. A familiar orb rests upon it.";
+	pixel_y = -15
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "nuO" = (
 /obj/fakeobject/pipe{
 	color = "b4b4b4";
@@ -66555,6 +66772,10 @@
 "nzY" = (
 /turf/space,
 /area/watchful_eye_sensor)
+"nAc" = (
+/obj/precursor_puzzle/innervator/red_west,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "nAf" = (
 /turf/unsimulated/floor/dojo/stonestair,
 /area/titlescreen)
@@ -67512,6 +67733,13 @@
 /obj/table/auto,
 /turf/unsimulated/floor/blackwhite/whitegrime,
 /area/observatory)
+"ofp" = (
+/obj/machinery/door/unpowered/blue,
+/obj/map/light/dimred,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "ofy" = (
 /obj/machinery/door/airlock/pyro{
 	name = "Crew Quarters"
@@ -67796,6 +68024,12 @@
 	},
 /turf/unsimulated/floor/arctic/plating,
 /area/upper_arctic/exterior/abyss)
+"orr" = (
+/mob/living/critter/shade,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "ors" = (
 /turf/unsimulated/floor/carpet{
 	dir = 4;
@@ -68216,6 +68450,11 @@
 /obj/mapping_helper/wingrille_spawn/auto,
 /turf/unsimulated/floor/plating,
 /area/shuttle/merchant_shuttle/right_centcom/cogmap2)
+"oKb" = (
+/obj/rack/precursor,
+/obj/random_item_spawner/menhir/one_or_zero,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "oKc" = (
 /obj/decal/poster/wallsign/stencil/right/three,
 /turf/unsimulated/floor/setpieces/gauntlet,
@@ -69907,6 +70146,8 @@
 	name = "medical center"
 	},
 /obj/mapping_helper/airlock/bolter,
+/obj/mapping_helper/airlock/hardener,
+/obj/mapping_helper/airlock/aiDisabler,
 /turf/unsimulated/floor/red,
 /area/syndicate_station/battlecruiser)
 "pWf" = (
@@ -70026,6 +70267,8 @@
 	name = "armory & firing range"
 	},
 /obj/mapping_helper/airlock/bolter,
+/obj/mapping_helper/airlock/hardener,
+/obj/mapping_helper/airlock/aiDisabler,
 /turf/unsimulated/floor/darkblue,
 /area/syndicate_station/battlecruiser)
 "pZn" = (
@@ -70056,6 +70299,14 @@
 /obj/mapping_helper/wingrille_spawn/auto,
 /turf/unsimulated/floor/engine,
 /area/shuttle/merchant_shuttle/left_centcom/cogmap2)
+"qbm" = (
+/obj/precursor_puzzle/orb_stand{
+	id = "THEN";
+	target_id = "NOW";
+	safeish = 1
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "qbv" = (
 /obj/stool/chair/couch{
 	dir = 4;
@@ -70362,6 +70613,14 @@
 /obj/decal/cleanable/blood,
 /turf/unsimulated/floor/green/checker,
 /area/owlery/owleryhall)
+"qpF" = (
+/obj/machinery/computer3/generic/secure_data/detnet,
+/turf/unsimulated/floor{
+	icon = 'icons/misc/beach.dmi';
+	icon_state = "sand";
+	name = "sand"
+	},
+/area/sim/area2)
 "qpG" = (
 /obj/cable{
 	icon_state = "1-4"
@@ -70817,6 +71076,14 @@
 	name = "blast door"
 	},
 /area/meat_derelict/entry)
+"qFK" = (
+/obj/rack/precursor,
+/obj/item/chilly_orb{
+	pixel_y = 9;
+	id = "THEN"
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "qFV" = (
 /obj/table/auto,
 /obj/item/paper{
@@ -71577,13 +71844,6 @@
 	icon_state = "fred1"
 	},
 /area/iomoon/base)
-"rlz" = (
-/obj/decoration/decorativeplant/plant7{
-	pixel_x = -5;
-	pixel_y = 1
-	},
-/turf/unsimulated/floor/wood/seven,
-/area/sim/gunsim/lobby)
 "rlL" = (
 /obj/fakeobject/pipe{
 	color = "b4b4b4";
@@ -71892,6 +72152,15 @@
 	},
 /turf/unsimulated/floor/plating,
 /area/hospital)
+"rwz" = (
+/obj/precursor_puzzle/orb_stand{
+	id = "FORLORN";
+	target_id = "FORBIDDEN";
+	safeish = 1;
+	receive_only = 1
+	},
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "rwD" = (
 /obj/machinery/door/airlock/pyro/classic{
 	dir = 4
@@ -73796,6 +74065,18 @@
 	},
 /turf/unsimulated/floor/carpet/red/decal,
 /area/centcom/offices/grifflez)
+"sPZ" = (
+/obj/rack/precursor,
+/obj/map/light/dimred,
+/obj/item/chilly_orb{
+	id = "TREPID";
+	color = "#f7e0e0";
+	desc = "Your eyes can't quite seem to focus on it. Something is wrong here."
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "sQe" = (
 /obj/fakeobject/dreambeach/biggest/big_palm,
 /turf/unsimulated/floor/dream/beach,
@@ -74238,6 +74519,12 @@
 /obj/machinery/light/small/floor/harsh,
 /turf/unsimulated/floor/plating,
 /area/centcom/lobby)
+"tkB" = (
+/obj/machinery/door/unpowered/blue,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "tkW" = (
 /obj/fakeobject/teleport_pad,
 /turf/unsimulated/floor/shuttle{
@@ -74258,6 +74545,10 @@
 /obj/decal/poster/wallsign/stencil/right/one,
 /turf/unsimulated/floor/setpieces/gauntlet,
 /area/sim/racing_track)
+"tmP" = (
+/obj/random_item_spawner/menhir/one,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "tnk" = (
 /obj/machinery/chem_dispenser/chemical,
 /obj/decal/stripe_delivery,
@@ -74569,6 +74860,14 @@
 "tGB" = (
 /turf/unsimulated/floor/grey/side,
 /area/centcom/offices/cogwerks)
+"tGP" = (
+/obj/precursor_puzzle/innervator{
+	vision_description = "An arc of blued silver, whispering the names of places. It calls from another time."
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "tGW" = (
 /obj/machinery/r_door_control/podbay/wizard,
 /turf/unsimulated/wall/auto/supernorn/wood,
@@ -75047,6 +75346,12 @@
 	},
 /turf/unsimulated/floor/carpet/arcade,
 /area/hospital)
+"ubK" = (
+/obj/landmark/menhir/penance,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 8
+	},
+/area/precursor/menhir)
 "uca" = (
 /obj/fakeobject/pipe{
 	color = "b4b4b4";
@@ -75961,6 +76266,14 @@
 /obj/mesh/grille/steel,
 /turf/space,
 /area/watchful_eye_sensor)
+"uLm" = (
+/obj/map/light/cyan{
+	brightness = 7
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "uLU" = (
 /obj/mesh/catwalk{
 	dir = 4
@@ -76007,6 +76320,13 @@
 /obj/fakeobject/synthomatic,
 /turf/unsimulated/floor/white,
 /area/owlery/lab)
+"uNL" = (
+/obj/map/light/cyan{
+	brightness = 7
+	},
+/obj/precursor_puzzle/innervator/ring_east,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "uNO" = (
 /obj/item/sticker/gold_star{
 	anchored = 1;
@@ -76027,6 +76347,12 @@
 /area/centcom/offices{
 	icon_state = "blue"
 	})
+"uOr" = (
+/mob/living/critter/shade,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "uOT" = (
 /obj/mesh/catwalk,
 /obj/cable{
@@ -76415,6 +76741,14 @@
 	dir = 8
 	},
 /area/owlery/gangzone)
+"vfG" = (
+/obj/machinery/door/unpowered/blue{
+	friendly_object = /obj/item/clothing/gloves/ring/ominous
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "vfY" = (
 /obj/fitness/speedbag/captain,
 /turf/unsimulated/floor/wood/eight{
@@ -77120,6 +77454,11 @@
 /obj/machinery/light/runway_light/delay3,
 /turf/space,
 /area/space)
+"vzY" = (
+/obj/rack/precursor,
+/obj/random_item_spawner/menhir/one,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "vAR" = (
 /obj/storage/closet/syndicate/personal,
 /turf/unsimulated/floor/redblack{
@@ -77380,6 +77719,10 @@
 	},
 /turf/unsimulated/floor/plating,
 /area/afterlife/bar)
+"vKK" = (
+/obj/machinery/door/unpowered/blue,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "vKW" = (
 /obj/machinery/sink/slim{
 	dir = 1;
@@ -77613,6 +77956,14 @@
 /obj/machinery/door/airlock/pyro/maintenance,
 /turf/unsimulated/floor/plating,
 /area/iomoon/base)
+"vRZ" = (
+/obj/map/light/cyan{
+	brightness = 7
+	},
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "vSm" = (
 /mob/living/critter/small_animal/cat{
 	desc = "This is Eloisa. She looks old, but sweet.";
@@ -77803,6 +78154,8 @@
 	name = "launch bay"
 	},
 /obj/mapping_helper/airlock/bolter,
+/obj/mapping_helper/airlock/hardener,
+/obj/mapping_helper/airlock/aiDisabler,
 /turf/unsimulated/floor/darkpurple,
 /area/syndicate_station/battlecruiser)
 "vYu" = (
@@ -78342,6 +78695,13 @@
 /obj/item/clothing/gloves/sailormoon,
 /turf/unsimulated/floor/wood/two,
 /area/centcom/offices/katzen)
+"wsr" = (
+/obj/map/light/cyan{
+	brightness = 7
+	},
+/obj/precursor_puzzle/innervator/ring_west,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "wsB" = (
 /obj/map/light/graveyard,
 /mob/living/critter/zombie/scientist,
@@ -79123,6 +79483,9 @@
 /obj/mapping_helper/access/armory,
 /turf/unsimulated/floor/plating,
 /area/hospital)
+"wTV" = (
+/turf/cordon,
+/area/precursor/menhir)
 "wUb" = (
 /obj/decal/poster/wallsign/escape_sign{
 	pixel_y = 16;
@@ -79554,6 +79917,12 @@
 /obj/item/clothing/glasses/monocle,
 /turf/unsimulated/floor/wood/two,
 /area/owlery/staffhall)
+"xmo" = (
+/obj/machinery/door/unpowered/blue,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 1
+	},
+/area/precursor/menhir)
 "xnd" = (
 /obj/cable{
 	icon_state = "1-2"
@@ -80081,6 +80450,12 @@
 	},
 /turf/unsimulated/floor/feather,
 /area/centcom/offices/leah)
+"xza" = (
+/obj/random_item_spawner/menhir/one,
+/turf/unsimulated/floor/setpieces/bluefloor{
+	dir = 4
+	},
+/area/precursor/menhir)
 "xzj" = (
 /mob/living/critter/shade,
 /turf/unsimulated/floor/void{
@@ -80196,6 +80571,10 @@
 	icon_state = "floor2"
 	},
 /area/shuttle/merchant_shuttle/right_centcom/donut2)
+"xBy" = (
+/mob/living/critter/shade,
+/turf/unsimulated/floor/setpieces/bluefloor,
+/area/precursor/menhir)
 "xBV" = (
 /obj/storage/crate/xmas,
 /turf/unsimulated/floor/shuttle{
@@ -99197,7 +99576,7 @@ bfQ
 bfQ
 bfQ
 bfQ
-bfQ
+gzG
 bfQ
 bZH
 bZH
@@ -126802,7 +127181,7 @@ bUm
 kEJ
 sQB
 cjh
-cjH
+qpF
 cjh
 ckx
 qQj
@@ -152770,7 +153149,7 @@ fjo
 xxJ
 mKt
 mKt
-rlz
+jmd
 uCm
 clv
 clv
@@ -154754,37 +155133,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
 cnw
 cnw
 cnw
@@ -155056,37 +155435,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -155358,37 +155737,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+lmA
+ikq
+ikq
+ikq
+ikq
+ikq
+lmA
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -155660,37 +156039,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -155962,37 +156341,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+jQt
+jQt
+gHj
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+hyO
+jQt
+hyO
+hyO
+uOr
+jQt
+ikq
+jQt
+jQt
+lmA
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -156264,37 +156643,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+jQt
+ikq
+hyO
+ikq
+jQt
+vzY
+jQt
+mwW
+jQt
+ikq
+jQt
+ikq
+ikq
+ikq
+jQt
+ikq
+ikq
+jQt
+ikq
+ikq
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -156566,37 +156945,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+mwT
+lkr
+fep
+lkr
+lkr
+lkr
+lkr
+mwT
+xmo
+lkr
+xmo
+lkr
+mwT
+lkr
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+lmA
+jQt
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -156868,37 +157247,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+jQt
+jQt
+ikq
+hyO
+ikq
+jQt
+mwW
+jQt
+lGO
+jQt
+nAc
+jQt
+ikq
+ikq
+ikq
+vKK
+ikq
+vKK
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -157170,37 +157549,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+tmP
+jQt
+jQt
+gHj
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+hyO
+jQt
+hyO
+hyO
+hyO
+jQt
+mwW
+jQt
+qFK
+jQt
+ikq
+jQt
+ikq
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -157472,37 +157851,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+mwT
+fkk
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+jQt
+ikq
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -157774,37 +158153,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+jQt
+ikq
+lmA
+tmP
+jQt
+lkr
+xmo
+orr
+jQt
+mwT
+jQt
+lkr
+jQt
+lkr
+jQt
+mwT
+jQt
+lkr
+jQt
+lkr
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -158076,37 +158455,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+hik
+lkr
+lkr
+jQt
+jQt
+ikq
+jQt
+ikq
+tkB
+ikq
+ikq
+ikq
+gHj
+ikq
+ikq
+ikq
+tkB
+ikq
+ikq
+lmA
+eli
+ikq
+ikq
+jQt
+ikq
+jQt
+dXs
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -158378,37 +158757,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+hyO
+jQt
+jQt
+jQt
+lkr
+lkr
+jQt
+lkr
+jQt
+iDu
+ikq
+ikq
+hyO
+ikq
+ikq
+ikq
+jQt
+lkr
+jQt
+lkr
+jQt
+fdz
+jQt
+jQt
+ikq
+jQt
+kzZ
+dXs
+aaa
 cnw
 cnw
 cnw
@@ -158680,37 +159059,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+hyO
+jQt
+hyO
+xBy
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+eli
+lkr
+eli
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+lkr
+lkr
+jQt
+jQt
+jQt
+ncb
+dXs
+aaa
 cnw
 cnw
 cnw
@@ -158982,37 +159361,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+fge
+vfG
+eli
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+foy
+lkr
+hyO
+qbm
+hyO
+lkr
+foy
+jQt
+ikq
+ikq
+jQt
+sPZ
+ikq
+ikq
+ofp
+ikq
+ofp
+ncb
+dXs
+aaa
 cnw
 cnw
 cnw
@@ -159284,37 +159663,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+hyO
+jQt
+tGP
+ikq
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+eli
+lkr
+eli
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+lkr
+lkr
+jQt
+jQt
+jQt
+ncb
+dXs
+aaa
 cnw
 cnw
 cnw
@@ -159586,37 +159965,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+hyO
+jQt
+jQt
+jQt
+lkr
+orr
+jQt
+lkr
+jQt
+guK
+ikq
+ikq
+hyO
+ikq
+ikq
+ikq
+jQt
+lkr
+jQt
+lkr
+jQt
+fdz
+jQt
+jQt
+ikq
+jQt
+kzZ
+dXs
+aaa
 cnw
 cnw
 cnw
@@ -159888,37 +160267,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+hik
+lkr
+lkr
+jQt
+jQt
+ikq
+jQt
+ikq
+tkB
+ikq
+ikq
+ikq
+gHj
+ikq
+ikq
+ikq
+tkB
+ikq
+ikq
+lmA
+eli
+ikq
+ikq
+jQt
+ikq
+jQt
+dXs
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -160190,37 +160569,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+jQt
+ikq
+lmA
+tmP
+jQt
+lkr
+xmo
+lkr
+jQt
+mwT
+jQt
+lkr
+jQt
+lkr
+jQt
+mwT
+jQt
+lkr
+jQt
+lkr
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -160492,37 +160871,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+mwT
+fkk
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+jQt
+ikq
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -160794,37 +161173,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+tmP
+jQt
+jQt
+gHj
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+hyO
+jQt
+hyO
+hyO
+hyO
+jQt
+vzY
+jQt
+vzY
+jQt
+ikq
+jQt
+ikq
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -161096,37 +161475,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+jQt
+jQt
+ikq
+xza
+ikq
+jQt
+oKb
+jQt
+oKb
+jQt
+fQM
+jQt
+ikq
+ikq
+ikq
+vKK
+xBy
+vKK
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -161398,37 +161777,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+mwT
+kDb
+hpW
+lkr
+lkr
+lkr
+lkr
+mwT
+fEd
+lkr
+xmo
+lkr
+mwT
+lkr
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+lmA
+jQt
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -161700,37 +162079,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+jQt
+ikq
+xza
+ikq
+jQt
+oKb
+jQt
+oKb
+jQt
+ikq
+jQt
+ikq
+ikq
+ikq
+jQt
+ikq
+ikq
+jQt
+ikq
+ikq
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -162002,37 +162381,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+jQt
+jQt
+gHj
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+hyO
+jQt
+hyO
+hyO
+hyO
+jQt
+ikq
+jQt
+jQt
+lmA
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -162304,37 +162683,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -162588,7 +162967,7 @@ iBW
 wel
 wel
 wel
-edr
+mNY
 wel
 wel
 aES
@@ -162606,37 +162985,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+lmA
+ikq
+ikq
+ikq
+ikq
+ikq
+lmA
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -162908,37 +163287,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -163210,37 +163589,37 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
+aaa
 cnw
 cnw
 cnw
@@ -163512,35 +163891,35 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -163775,7 +164154,7 @@ pfF
 rAC
 rou
 wel
-dyf
+gZl
 dyu
 dyF
 wel
@@ -163814,35 +164193,35 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+uLm
+jQt
+ikq
+jQt
+eMP
+eMP
+eMP
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -164116,35 +164495,35 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+eMP
+eMP
+jQt
+hyO
+jQt
+jQt
+jQt
+eMP
+eMP
+eMP
+jQt
+ikq
+ikq
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -164418,35 +164797,35 @@ aaa
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+jQt
+jQt
+eMP
+ubK
+eMP
+eMP
+jQt
+hyO
+jQt
+hyO
+jQt
+jQt
+jQt
+gci
+jQt
+jQt
+jQt
+jQt
+gtp
+jQt
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -164720,35 +165099,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+ikq
+jQt
+jQt
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -165022,35 +165401,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+uLm
+xmo
+lkr
+xmo
+lkr
+vRZ
+eli
+lkr
+lkr
+lkr
+lkr
+lkr
+lkr
+vRZ
+jQt
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -165324,35 +165703,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+gci
+jQt
+jQt
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+ikq
+jQt
+jQt
+jQt
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -165626,35 +166005,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+lkr
+kDb
+lkr
+vRZ
+eli
+lkr
+lkr
+lkr
+eli
+jQt
+hyO
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -165928,35 +166307,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+ikq
+eYt
+ikq
+ikq
+ikq
+eYt
+jQt
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -166230,35 +166609,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+lkr
+xmo
+lkr
+jQt
+lkr
+jQt
+lkr
+jQt
+lkr
+jQt
+lkr
+xmo
+lkr
+jQt
+lkr
+lkr
+lkr
+lkr
+lkr
+jQt
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -166532,35 +166911,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+eYt
+jQt
+ikq
+jQt
+jQt
+ikq
+jQt
+ikq
+tkB
+ikq
+ikq
+ikq
+uLm
+ikq
+ikq
+ikq
+jQt
+jQt
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -166834,35 +167213,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+ikq
+jQt
+jQt
+jQt
+lkr
+lkr
+jQt
+lkr
+jQt
+wsr
+ikq
+ikq
+hyO
+ikq
+ikq
+eYt
+jQt
+ikq
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -167136,35 +167515,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+ikq
+jQt
+hyO
+ikq
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+eli
+lkr
+eli
+ikq
+jQt
+jQt
+eli
+vRZ
+eli
+eMP
+eMP
+eli
+vRZ
+eli
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -167438,35 +167817,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+ikq
+jQt
+nkT
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+lkr
+lkr
+hyO
+jkW
+hyO
+lkr
+lkr
+vfG
+hyO
+nuu
+hyO
+lkr
+lkr
+hyO
+rwz
+hyO
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -167740,35 +168119,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+ikq
+jQt
+hyO
+ikq
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+eli
+lkr
+eli
+ikq
+jQt
+jQt
+eli
+vRZ
+eli
+eMP
+eMP
+eli
+vRZ
+eli
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -168042,35 +168421,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+ikq
+jQt
+jQt
+jQt
+lkr
+lkr
+jQt
+lkr
+jQt
+uNL
+ikq
+ikq
+hyO
+ikq
+ikq
+eYt
+jQt
+ikq
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -168344,35 +168723,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+eYt
+jQt
+ikq
+jQt
+jQt
+ikq
+jQt
+ikq
+tkB
+ikq
+ikq
+ikq
+uLm
+ikq
+ikq
+ikq
+jQt
+jQt
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -168646,35 +169025,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+jQt
+jQt
+jQt
+ikq
+ikq
+jQt
+lkr
+xmo
+lkr
+jQt
+lkr
+jQt
+lkr
+jQt
+lkr
+jQt
+lkr
+xmo
+lkr
+jQt
+lkr
+lkr
+lkr
+lkr
+lkr
+jQt
+jQt
+aaa
 cnw
 cnw
 cnw
@@ -168948,35 +169327,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+jQt
+jQt
+jQt
+jQt
+jQt
+ikq
+ikq
+eYt
+ikq
+ikq
+ikq
+eYt
+jQt
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -169250,35 +169629,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+lkr
+kDb
+lkr
+vRZ
+eli
+lkr
+lkr
+lkr
+eli
+jQt
+hyO
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -169552,35 +169931,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+gci
+jQt
+jQt
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+ikq
+jQt
+jQt
+jQt
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -169854,35 +170233,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+uLm
+xmo
+lkr
+xmo
+lkr
+vRZ
+eli
+lkr
+lkr
+lkr
+lkr
+lkr
+lkr
+vRZ
+jQt
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -170156,35 +170535,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+jQt
+jQt
+eMP
+eMP
+eMP
+eMP
+eMP
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+hyO
+jQt
+ikq
+jQt
+ikq
+jQt
+ikq
+jQt
+jQt
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -170458,35 +170837,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+jQt
+jQt
+eMP
+ubK
+eMP
+eMP
+jQt
+hyO
+jQt
+hyO
+jQt
+jQt
+jQt
+gci
+jQt
+jQt
+jQt
+jQt
+gtp
+jQt
+jQt
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -170760,35 +171139,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+eMP
+eMP
+jQt
+hyO
+jQt
+jQt
+jQt
+eMP
+eMP
+eMP
+jQt
+ikq
+ikq
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -171062,35 +171441,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+uLm
+jQt
+ikq
+jQt
+eMP
+eMP
+eMP
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
@@ -171364,35 +171743,35 @@ cnw
 cnw
 cnw
 cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
-cnw
+aaa
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+jQt
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+wTV
+aaa
 cnw
 cnw
 cnw
