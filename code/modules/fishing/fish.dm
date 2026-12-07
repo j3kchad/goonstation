@@ -778,7 +778,7 @@ TYPEINFO(/obj/item/reagent_containers/food/fish/blood_fish)
 
 
 TYPEINFO(/obj/item/reagent_containers/food/fish/butt_fish)
-	appears_in_fish_collection = TRUE
+	fish_collection_type = FISH::COLLECTION::NORMAL
 /obj/item/reagent_containers/food/fish/butt_fish
 	name = "buttfish"
 	desc = "The actual fuck is this!? It's staring right at you with its little brown eye! Somehow it of reminds you of "
@@ -796,7 +796,7 @@ TYPEINFO(/obj/item/reagent_containers/food/fish/butt_fish)
 								'sound/voice/farts/fart4.ogg', \
 								'sound/voice/farts/fart5.ogg')
 
-	proc/buttfish_burst() /* Buttfish are basically fragile whoopie cushions so they are gonna burst open a lot hehe */
+	proc/buttfish_burst() /* Buttfish are basically fragile whoopie cushions so they are gonna burst open a lot */
 		var/turf/T = get_turf(src)
 		if(T)
 			T.visible_message(
@@ -805,7 +805,7 @@ TYPEINFO(/obj/item/reagent_containers/food/fish/butt_fish)
 			playsound(T, pick(src.sound_fart), 50, TRUE)
 		qdel(src)
 
-	proc/possible_butt_names()  /* of course the butt fish need random names like the roses do he  */
+	proc/possible_butt_names()  /* of course the butt fish need random names like the roses do  */
 		var/list/possible_names = list()
 		for(var/mob/M in mobs)
 			if(!M.mind)
@@ -841,6 +841,8 @@ TYPEINFO(/obj/item/reagent_containers/food/fish/butt_fish)
 			butt_name = chosen_mob.real_name
 		desc = desc + butt_name + "."
 
+
+
 	attack(mob/target, mob/user, def_zone, is_special, params)
 		. = ..()
 		if (prob(20))
@@ -853,13 +855,14 @@ TYPEINFO(/obj/item/reagent_containers/food/fish/butt_fish)
 			buttfish_burst()
 			qdel(src)
 			return
+		var/fart_roll = rand(0,100)
 
 		if (fart_roll <= 55) /* 50% chance to play a fart sound (as well as the usual fish slap)*/
-			playsound(target, pick(src.sound_fart), rand(50, 80), TRUE, 0, (1.5 - rand()))
+			playsound(src, pick(src.sound_fart), rand(50, 80), TRUE, 0, (1.5 - rand()))
 			return
 
 		if (fart_roll <= 57) /* 2% chance of playing a novelty car horn fart */
-			playsound(target, 'sound/voice/farts/novelty_carhorn_fart_1.ogg', 100, TRUE, 0, 1)
+			playsound(src, 'sound/voice/farts/novelty_carhorn_fart_1.ogg', 100, TRUE, 0, 1)
 
 	attackby(obj/item/W, mob/user)
 		if (istool(W, src.slice_tools))
