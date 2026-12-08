@@ -871,7 +871,7 @@ TYPEINFO(/obj/item/reagent_containers/food/fish/butt_fish)
 		..()
 
 TYPEINFO(/obj/item/reagent_containers/food/fish/eye_mutant)
-	appears_in_fish_collection = TRUE
+	fish_collection_type = FISH::COLLECTION::NORMAL
 /obj/item/reagent_containers/food/fish/eye_mutant
 	name = "eye mutant"
 	desc = "Was this a fish once? It's got too many eyes on you."
